@@ -20,3 +20,4 @@ function abrirCatalago(){
 function fecharCatalago(){
     document.getElementById("formModal").classList.add("hidden");
 }
+s
