@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turbo Life</title>
+</head>
+<body>
+    <header class="turbo">
+        <img class="logo" src="img/Logo.png" alt="Logo">
+        <button class="btn" onclick="abrirCatalago()">Adicionar Carro</button>
+    </header>
+
+    <main class="content">
+        <div id="carroList" class="gird-container"> </div>
+    </main>
+
+    <div id="formModal" class="modal hidden">
+        <div class="modal-card">
+            <h2>Cadastro Carro</h2>
+            <form id="carroForm">
+                <label>Modelo</label>
+                <input type="text" id="modelo" required>
+
+                <label>Porte</label>
+                <div class="input-row">
+                    <select id="por1te"></select>
+                    <button onclick="abrirModalCarro()">-</button>
+                </div>
+
+                <label>Ano</label>
+                <input type="number" id="ano" min="1886">
+
+                <label>Descrição</label>
+                <input type="text" id="descricao">
+
+                <label>Imagem do Carro</label>
+                <input type="text" id="carroUrl" placeholder="https://exemplo.com/capa.jpg">
+
+                <div class="botao">
+                    <button type="button" class="btn primary" onclick="salvarCarro()">Adicionar</button>
+                    <button type="button" class="btn" onclick="fecharCatalago()">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <section id="carro" class="carro"></section>
+
+
+    <script src="script/script.js"></script>
+    <script>catalogar()</script>
+</body>
+</html>
